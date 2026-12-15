@@ -6094,5 +6094,17 @@
   "w3lld1": {
     "login": "w3lld1",
     "location": null
+  },
+  "xyos": {
+    "login": "xyos",
+    "location": "Utrecht"
+  },
+  "jacobhughes-monzo": {
+    "login": "jacobhughes-monzo",
+    "location": null
+  },
+  "pcbeingused33": {
+    "login": "pcbeingused33",
+    "location": "Santo Domingo, Dominican Republic"
   }
 }
